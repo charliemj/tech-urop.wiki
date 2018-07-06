@@ -1,5 +1,6 @@
 # A Guided Tour of the Sheet
 (This page also found [here](https://docs.google.com/document/d/1hZRfKjxFg4KSPQue7mtTiC1i7YqHqsmytmWQjUvNvnc/edit?usp=sharing))
+
 Right away you’ll note the tabs along the bottom (some of those are new!). These have changed a lot throughout the course of the year, so I’m going to describe each one’s function. Here goes:
  
 ## Arts Member List
